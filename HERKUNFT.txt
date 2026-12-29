@@ -1,0 +1,68 @@
+Life is Good · Buchdesign 1.7.7
+Herkunft der Texturen
+Stand 29.12.2026
+
+Der Katalog TEXTUREN-HERKUNFT.csv enthält alle 3.206 PNG-Dateien dieser
+Fassung. Er führt den technischen Ursprung der Datei und Angaben zur
+Gestaltung getrennt auf. Eine Motivgruppe kann mehrere Ausschnitte,
+Sprachen, Zustände oder identische Dateiinhalte umfassen.
+
+Für die folgenden 601 Dateien beschrieb der Betreiber des Servers
+Life is Good am 28.12.2026 die Entstehung der jeweiligen Motivgruppe.
+
+E · Eigene Ausarbeitung nach KI-Entwurf · 594 Dateien
+272 Motivdateien und 317 Dateien für Menüs und Gegenstände des
+Abenteurerbuchs basieren auf Entwürfen aus ChatGPT. Der Betreiber
+passte die Grundstrukturen an und gestaltete eigene Motive und
+Darstellungen. Für die vier Totems seines Plugins Totem Enjoy und
+die Pneuma-Blume gab er die Gestaltung vor, ließ die Entwürfe mit
+ChatGPT erstellen und verbesserte die Texturen selbst.
+
+M · Eigene Mitgestaltung mit KI-Unterstützung · 2 Dateien
+Der Betreiber wirkte an der beauftragten Buchoberfläche book.png
+mit und gestaltete das Arkane Vermächtnis mithilfe von ChatGPT.
+
+K · KI-Entwurf im Auftrag · 5 Dateien
+Der Betreiber beauftragte das Paketbild bei ChatGPT. Auch die vier
+Blätterpfeile des Buchmenüs stammen nach seiner Angabe aus ChatGPT.
+Für diese fünf Dateien hat er keine weitere eigene Bearbeitung
+angegeben.
+
+P · Bereits dokumentierte Projektdateien · 266 Dateien
+217 Dateien aus dem ExpBank-Projekt, 47 aus BookSkin und zwei
+Arkanum-Buchgestaltungen sind über die bisherigen Projektstände
+nachvollziehbar. Diese Zuordnung beschreibt die Dateiquelle.
+Die ergänzenden Angaben des Betreibers zu den anderen 601 Dateien
+wurden nicht auf diese 266 Dateien übertragen.
+
+S · Selbst erstellte MehrTrims-Texturen laut Betreiber · 2.339 Dateien
+Am 29.12.2026 erklärte der Betreiber ausdrücklich, dass er die neuen
+Texturen aus MehrTrims-26.4-64x64.zip selbst erstellt hat. Die
+2.339 PNG-Dateien im Namespace mehrtrims wurden entsprechend
+aufgenommen. Das separat gelieferte MehrTrims-Paketbild wurde nicht
+übernommen; das bisherige Life-is-Good-Paketbild bleibt erhalten.
+Zusätzlich wurden 5.508 technische JSON-Definitionen aus der
+bereitgestellten ZIP für Modelle, Items und Equipment übernommen.
+Die Aussage zur eigenen Erstellung bezieht sich auf die Texturen,
+nicht pauschal auf den Code oder die technischen Definitionen.
+Diese enthalten auch Verweise auf Vanilla-Modelle; keine Vanilla-
+Blockmodelle oder globalen Vanilla-Überschreibungen wurden hinzugefügt.
+Die früher entfernten MoreTrims- und Anti-Xray-Dateien bleiben entfernt.
+
+Zur Einordnung
+Die Angaben zur Gestaltung stammen vom Betreiber. Sie wurden den Dateien
+anhand des Katalogs zu Version 1.7.5 zugeordnet. Die Dateiprüfungen belegen
+die technische Zuordnung. Sie erlauben keine unabhängige Bestätigung der
+Urheberschaft oder der Schutzfähigkeit jeder einzelnen Grafik.
+Für eigene Gestaltungen gelten die Bedingungen in LICENSE-LIFE-IS-GOOD.txt
+im Umfang der Rechte des Betreibers. Rechte Dritter bleiben unberührt.
+
+Alle PNG-Dateien enthalten einen textlichen Nutzungshinweis. Die bisherigen
+867 Dateien sind bytegenau aus Version 1.7.6 übernommen. Die neuen
+2.339 PNG-Dateien behalten die ursprünglichen Bilddaten und enthalten
+zusätzlich denselben Nutzungshinweis. sha256_1_7_5 bezeichnet frühere
+Dateiprüfsummen, sha256_1_7_6 die Dateien der bisherigen Version,
+sha256_import die unveränderten neuen Eingabedateien, und sha256
+die jeweiligen aktuellen Dateiprüfsummen. In der Spalte vorherige_quellgruppe
+bedeutet B Basispaket, M globale Buchoberfläche, U Paketbild und P
+Projektdatei. Die neue Spalte status verwendet die oben erklärte Einteilung.

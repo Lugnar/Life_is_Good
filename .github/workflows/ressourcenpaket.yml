@@ -1,0 +1,47 @@
+name: Ressourcenpaket 1.7.7 veröffentlichen
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/ressourcenpaket.yml'
+      - 'paket/1.7.7/part-*'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    if: github.repository == 'Lugnar/Life_is_Good' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      FILE: Life_is_Good-Buchdesign-1.7.7-26.4.zip
+      TAG: v1.7.7
+    steps:
+      - name: Paket aus diesem Commit laden
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Originalarchiv zusammensetzen und prüfen
+        shell: bash
+        run: |
+          set -euo pipefail
+          cat paket/1.7.7/part-{01..13} > "$FILE"
+          test "$(stat -c %s "$FILE")" = 36936942
+          echo "e3d629c0563c81dd8241e1394bf884ef9451130513ef7c1b9688aa9ad9887ec2  $FILE" | sha256sum -c -
+          echo "9f1230cd1057d0594f2fb0cbc36fd4c3ac659d21  $FILE" | sha1sum -c -
+          unzip -tq "$FILE"
+          unzip -p "$FILE" LICENSE-LIFE-IS-GOOD.txt | cmp - LICENSE-LIFE-IS-GOOD.txt
+          unzip -p "$FILE" pack.mcmeta | jq -e '.pack.min_format == [104,0] and .pack.max_format == [104,0]'
+      - name: Geprüfte ZIP als GitHub-Release veröffentlichen
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if ! gh release view "$TAG" >/dev/null 2>&1; then
+            gh release create "$TAG" "$FILE" --target "$GITHUB_SHA" --title "Life is Good 1.7.7 · Minecraft Java 26.4" --notes-file VERSION.md
+          fi
+          gh release download "$TAG" --pattern "$FILE" --dir "$RUNNER_TEMP/pack-check"
+          cmp "$FILE" "$RUNNER_TEMP/pack-check/$FILE"
