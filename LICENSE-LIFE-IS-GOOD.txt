@@ -1,0 +1,40 @@
+Life is Good · Buchdesign 1.7.7
+Nutzungsbedingungen für Texturen und Gestaltungen
+Stand 29.12.2026
+
+1. Spielbetrieb
+Du darfst das Paket für die Verwendung auf dem Minecraft-Server
+Life is Good herunterladen, im Spiel anzeigen und die dafür nötigen
+technischen Kopien einschließlich der lokalen Zwischenspeicherung anlegen.
+
+2. Weitere Verwendung
+Soweit dem Betreiber von Life is Good die entsprechenden Rechte zustehen,
+ist für jede weitergehende Nutzung eine vorherige ausdrückliche Freigabe
+erforderlich. Ohne diese Freigabe darfst du insbesondere keine Texturen,
+Motive, Symbole oder Buchgestaltungen für andere Zwecke aus dem Paket
+entnehmen, bearbeiten, in eigene Pakete übernehmen, auf anderen Servern
+verwenden, veröffentlichen, verkaufen oder an Dritte weitergeben. Das gilt
+auch für die Weitergabe des Gesamtpakets und abgeleiteter Sammlungen im
+Umfang dieser Rechte.
+
+3. Freigabe
+Der jeweilige Rechteinhaber kann Ausnahmen erlauben. Die Freigabe gilt im
+vereinbarten Umfang und zu den vereinbarten Bedingungen. Eine schriftliche
+Dokumentation der Freigabe wird empfohlen.
+
+4. Geltungsbereich
+Der Katalog TEXTUREN-HERKUNFT.csv und HERKUNFT.txt dokumentieren die
+Projektdateien und die Angaben zum Einsatz von KI und zur menschlichen
+Gestaltung. Die Bedingungen gelten für die eigenen geschützten Anteile,
+soweit der Betreiber über die betreffenden Rechte verfügen kann.
+Dies umfasst die neuen MehrTrims-Texturen, deren eigene Erstellung
+der Betreiber am 29.12.2026 angegeben hat, im selben Umfang.
+Rechte Dritter, einschlägige Dritt-Lizenzen, gesetzlich erlaubte
+Nutzungen und zwingendes Recht bleiben unberührt. Für ungeschützte
+Inhalte wird kein ausschließliches Urheberrecht beansprucht.
+
+5. Minecraft und Drittsoftware
+Inoffizielles Minecraft-Ressourcenpaket. Keine Genehmigung oder Verbindung
+zu Mojang oder Microsoft. Die Rechte an Minecraft und an Drittsoftware
+verbleiben bei ihren jeweiligen Rechteinhabern. Die kommerzielle
+AdvancedEnchantments-JAR ist kein Bestandteil dieses Ressourcenpakets.
