@@ -6,15 +6,15 @@
 
 Ein gemeinsames Ressourcenpaket für den Server Life is Good. Es enthält die Menüs für Abenteurerbuch, Bank, Marktplatz, Gilde, Verzauberungen und Geisterwelt sowie Totems, die Pneuma-Blume und 18 MehrTrims-Sets.
 
-Vor dem Download bitte die [Nutzungsbedingungen](LICENSE-LIFE-IS-GOOD.txt) beachten. Weitere Angaben stehen im [Herkunftsnachweis](HERKUNFT.txt).
+**Nutzung ausschließlich auf dem Originalserver Life is Good.** Das Ressourcenpaket ist kein frei nutzbares oder Open-Source-Paket. Andere Serverbetreiber dürfen die eigenen geschützten Bestandteile ohne ausdrückliche Freigabe weder nutzen noch weitergeben oder in eigene Pakete übernehmen. Der öffentliche Download dient ausschließlich der Spielteilnahme auf Life is Good. [Nutzungsbedingungen](LICENSE-LIFE-IS-GOOD.txt) und [Herkunftsnachweis](HERKUNFT.txt).
 
 [**Ressourcenpaket herunterladen · ZIP · 36,94 MB**](https://github.com/Lugnar/Life_is_Good/releases/download/v1.7.7/Life_is_Good-Buchdesign-1.7.7-26.4.zip)
 
 ## Für Spieler
 
-Wenn der Server den Download anbietet, kannst du das Paket direkt in Minecraft annehmen. Zur manuellen Installation die ZIP ungeöffnet in den Ordner `resourcepacks` kopieren und unter **Optionen → Ressourcenpakete** aktivieren. Ältere Einzelpakete deaktivieren.
+Wenn der Server den Download anbietet, kannst du das Paket direkt in Minecraft annehmen. Zur manuellen Installation für den Originalserver Life is Good die ZIP ungeöffnet in den Ordner `resourcepacks` kopieren und unter **Optionen → Ressourcenpakete** aktivieren. Ältere Einzelpakete deaktivieren.
 
-## Für den Server
+## Für den Originalserver (Betreiber)
 
 Den Server stoppen und die vorhandenen Einstellungen sichern. In `server.properties` diese beiden Werte ersetzen. Jede Einstellung sollte nur einmal vorkommen.
 

@@ -1,11 +1,20 @@
 Life is Good · Buchdesign 1.7.7
 Nutzungsbedingungen für Texturen und Gestaltungen
-Stand 29.12.2026
+Stand 31.12.2026
+Copyright © 2026 Lugnar – alle Rechte vorbehalten, soweit rechtlich geschützt.
 
 1. Spielbetrieb
 Du darfst das Paket für die Verwendung auf dem Minecraft-Server
 Life is Good herunterladen, im Spiel anzeigen und die dafür nötigen
 technischen Kopien einschließlich der lokalen Zwischenspeicherung anlegen.
+Diese unentgeltliche, nicht ausschließliche Erlaubnis ist ausschließlich
+auf die Teilnahme am Spielbetrieb des vom Rechteinhaber betriebenen
+oder ausdrücklich freigegebenen Originalservers Life is Good beschränkt.
+Der öffentliche Download erteilt keine Erlaubnis zur Nutzung auf fremden
+Servern, in eigenen Welten, eigenen Projekten oder anderen Ressourcenpaketen.
+Andere Serverbetreiber erhalten keine Nutzungs- oder Verbreitungsrechte
+an den eigenen geschützten Bestandteilen ohne vorherige ausdrückliche
+Freigabe. Der bloße Zugriff auf GitHub oder die ZIP-Datei ändert dies nicht.
 
 2. Weitere Verwendung
 Soweit dem Betreiber von Life is Good die entsprechenden Rechte zustehen,
@@ -19,8 +28,8 @@ Umfang dieser Rechte.
 
 3. Freigabe
 Der jeweilige Rechteinhaber kann Ausnahmen erlauben. Die Freigabe gilt im
-vereinbarten Umfang und zu den vereinbarten Bedingungen. Eine schriftliche
-Dokumentation der Freigabe wird empfohlen.
+vereinbarten Umfang und zu den vereinbarten Bedingungen. Eine Freigabe muss vor der weitergehenden Nutzung ausdrücklich vorliegen;
+sie kann bei Lugnar (https://github.com/Lugnar) angefragt werden.
 
 4. Geltungsbereich
 Der Katalog TEXTUREN-HERKUNFT.csv und HERKUNFT.txt dokumentieren die
@@ -30,7 +39,8 @@ soweit der Betreiber über die betreffenden Rechte verfügen kann.
 Dies umfasst die neuen MehrTrims-Texturen, deren eigene Erstellung
 der Betreiber am 29.12.2026 angegeben hat, im selben Umfang.
 Rechte Dritter, einschlägige Dritt-Lizenzen, gesetzlich erlaubte
-Nutzungen und zwingendes Recht bleiben unberührt. Für ungeschützte
+Nutzungen und zwingendes Recht bleiben unberührt. Bereits wirksam gewährte
+anderweitige Nutzungsrechte werden nicht rückwirkend entzogen. Für ungeschützte
 Inhalte wird kein ausschließliches Urheberrecht beansprucht.
 
 5. Minecraft und Drittsoftware
