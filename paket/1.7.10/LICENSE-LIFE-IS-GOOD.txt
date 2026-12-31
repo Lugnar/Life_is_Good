@@ -1,0 +1,41 @@
+Life is Good · Buchdesign 1.7.10
+Nutzungsbedingungen für Texturen und Gestaltungen
+Copyright (c) 2026 WuppsiDuppsi · Eigene Projektanteile
+Stand 31.12.2026
+
+1. Spielbetrieb
+Du darfst das Paket für die Verwendung auf dem Minecraft-Server
+Life is Good herunterladen, im Spiel anzeigen und die dafür nötigen
+technischen Kopien einschließlich der lokalen Zwischenspeicherung anlegen.
+
+2. Weitere Verwendung und Repacking
+Soweit dem Betreiber von Life is Good die entsprechenden Rechte zustehen,
+ist für jede weitergehende Nutzung eine vorherige ausdrückliche Freigabe
+erforderlich. Ohne diese Freigabe darfst du das Paket weder vollständig
+noch in Teilen neu verpacken (Repacking) oder weitergeben. Das gilt auch
+für geänderte Fassungen und die Aufnahme in andere Ressourcenpakete.
+Du darfst ohne diese Freigabe insbesondere keine Texturen, Motive, Symbole,
+Schriften oder Buchgestaltungen für andere Zwecke entnehmen, bearbeiten,
+auf anderen Servern verwenden, veröffentlichen oder verkaufen.
+
+3. Freigabe
+Der jeweilige Rechteinhaber kann Ausnahmen erlauben. Die Freigabe gilt im
+vereinbarten Umfang und zu den vereinbarten Bedingungen. Eine schriftliche
+Dokumentation der Freigabe wird empfohlen.
+
+4. Geltungsbereich
+Der Katalog TEXTUREN-HERKUNFT.csv und HERKUNFT.txt dokumentieren die
+Projektdateien und die Angaben zum Einsatz von KI und zur menschlichen
+Gestaltung. Die Bedingungen gelten für die eigenen geschützten Anteile,
+soweit der Betreiber über die betreffenden Rechte verfügen kann.
+Dies umfasst die neuen MehrTrims-Texturen, deren eigene Erstellung
+der Betreiber am 29.12.2026 angegeben hat, im selben Umfang.
+Rechte Dritter, einschlägige Dritt-Lizenzen, gesetzlich erlaubte
+Nutzungen und zwingendes Recht bleiben unberührt. Für ungeschützte
+Inhalte wird kein ausschließliches Urheberrecht beansprucht.
+
+5. Minecraft und Drittsoftware
+Inoffizielles Minecraft-Ressourcenpaket. Keine Genehmigung oder Verbindung
+zu Mojang oder Microsoft. Die Rechte an Minecraft und an Drittsoftware
+verbleiben bei ihren jeweiligen Rechteinhabern. Die kommerzielle
+AdvancedEnchantments-JAR ist kein Bestandteil dieses Ressourcenpakets.

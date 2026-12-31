@@ -1,10 +1,10 @@
 **Ressourcenpaket für Minecraft Java 26.4**
 
-Enthalten sind die Buchmenüs für Abenteuer, Bank, Marktplatz und Gilde sowie die Motive für Verzauberungen, Geisterwelt, Totems, Pneuma und die 18 MehrTrims-Sets.
+Gesperrte Kategorien im Sammelalbum sind jetzt an grauen Symbolen erkennbar. Auch das Hauptmenü zeigt an, wenn das Album noch gesperrt ist. Das Paket enthält die angepassten deutschen und englischen Buchseiten, eine eigene Schrift für die Questanzeige und alle 18 MehrTrims-Sets.
 
-Lade für Minecraft die Datei `Life_is_Good-Buchdesign-1.7.7-26.4.zip` unter **Assets** herunter und lasse sie gepackt. Die automatisch erzeugten Quellcodearchive eignen sich nicht als Ressourcenpaket.
+Lade für Minecraft die Datei `Life_is_Good-Buchdesign-1.7.10-26.4.zip` unter **Assets** herunter und lasse sie gepackt. Die automatisch erzeugten Quellcodearchive eignen sich nicht als Ressourcenpaket.
 
 **SHA-1 für den Server**  
-`9f1230cd1057d0594f2fb0cbc36fd4c3ac659d21`
+`96b22fbd3e4af5d9f3313eca181d0a9480a93068`
 
-Bitte beachte vor dem Download die [Nutzungsbedingungen](https://github.com/Lugnar/Life_is_Good/blob/main/LICENSE-LIFE-IS-GOOD.txt).
+Das Paket ist für den Originalserver Life is Good bestimmt. Bitte beachte vor dem Download die [Nutzungsbedingungen](https://github.com/Lugnar/Life_is_Good/blob/main/LICENSE-LIFE-IS-GOOD.txt).

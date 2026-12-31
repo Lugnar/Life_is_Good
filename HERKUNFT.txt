@@ -1,11 +1,13 @@
-Life is Good · Buchdesign 1.7.7
+Life is Good · Buchdesign 1.7.10
 Herkunft der Texturen
-Stand 29.12.2026
+Stand 31.12.2026
 
-Der Katalog TEXTUREN-HERKUNFT.csv enthält alle 3.206 PNG-Dateien dieser
+Der Katalog TEXTUREN-HERKUNFT.csv enthält alle 3.273 PNG-Dateien dieser
 Fassung. Er führt den technischen Ursprung der Datei und Angaben zur
 Gestaltung getrennt auf. Eine Motivgruppe kann mehrere Ausschnitte,
 Sprachen, Zustände oder identische Dateiinhalte umfassen.
+
+Herkunft der bisherigen 3.206 Texturen aus Version 1.7.7
 
 Für die folgenden 601 Dateien beschrieb der Betreiber des Servers
 Life is Good am 28.12.2026 die Entstehung der jeweiligen Motivgruppe.
@@ -57,12 +59,34 @@ Urheberschaft oder der Schutzfähigkeit jeder einzelnen Grafik.
 Für eigene Gestaltungen gelten die Bedingungen in LICENSE-LIFE-IS-GOOD.txt
 im Umfang der Rechte des Betreibers. Rechte Dritter bleiben unberührt.
 
-Alle PNG-Dateien enthalten einen textlichen Nutzungshinweis. Die bisherigen
-867 Dateien sind bytegenau aus Version 1.7.6 übernommen. Die neuen
-2.339 PNG-Dateien behalten die ursprünglichen Bilddaten und enthalten
-zusätzlich denselben Nutzungshinweis. sha256_1_7_5 bezeichnet frühere
-Dateiprüfsummen, sha256_1_7_6 die Dateien der bisherigen Version,
-sha256_import die unveränderten neuen Eingabedateien, und sha256
-die jeweiligen aktuellen Dateiprüfsummen. In der Spalte vorherige_quellgruppe
-bedeutet B Basispaket, M globale Buchoberfläche, U Paketbild und P
-Projektdatei. Die neue Spalte status verwendet die oben erklärte Einteilung.
+Ergänzungen für Buchdesign 1.7.9
+Die 57 zusätzlichen Projektdateien werden im Katalog mit P markiert.
+Davon sind 54 Bildteile für die deutschen und englischen Buchseiten,
+ein Rahmen für sechs Ränge, eine Pergamentfläche und eine Schriftgrafik
+für die Questanzeige. Die Menügestaltung wurde aus der freigegebenen
+Webvorschau und dem Basispaket 1.7.7 rekonstruiert. Drei der bisherigen
+Dateien erhielten angepasste Bildbereiche für das Hauptmenü und die
+Titelauswahl. Der Katalog behält deren bisherige Herkunft bei.
+
+Die Schriftgrafik der Questanzeige basiert auf der enthaltenen Datei
+assets/adventurebook/textures/font/ranks331/text0.png. Hinzu kommen
+16 Schriftdefinitionen und zwei Sprachdateien für die Anzeige.
+Die technischen Definitionen sind keine zusätzlichen PNG-Dateien.
+
+Ergänzungen für Buchdesign 1.7.10
+Alle 3.263 PNG-Dateien der Fassung 1.7.9 bleiben unverändert. Zehn
+zusätzliche Varianten zeigen das silberne Schloss und die graue Schaltfläche
+für gesperrte Inhalte. Die sieben Kategoriesymbole, eine Hauptmenügrafik
+für beide Sprachen und zwei Menüwechselgrafiken basieren auf den vorhandenen
+Symbolen und Menüs. Die Quellpfade stehen im Katalog.
+
+Alle PNG-Dateien enthalten den Nutzungshinweis von Life is Good.
+3.203 Dateien entsprechen bytegenau der Fassung 1.7.7. Die übrigen 70 neuen
+oder angepassten Grafiken enthalten denselben Hinweis als Textmetadaten.
+Die Bilddaten bleiben bei dieser Kennzeichnung unverändert.
+
+Der Katalog führt die aktuellen SHA-256-Prüfsummen unter sha256 und die
+Dateigrößen unter bytes. sha256_1_7_7 bezeichnet die vorherigen Dateien
+des Basispakets. Die früheren Prüfsummen und Importangaben sind erhalten.
+In der Spalte vorherige_quellgruppe steht B für Basispaket, M für globale
+Buchoberfläche, U für Paketbild und P für Projektdatei.
